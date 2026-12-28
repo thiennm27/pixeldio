@@ -1,0 +1,8 @@
+{
+  "name": "pixeldio",
+  "description": "Pixeldio: pixel art pictures, GIFs and short films with music, drawn in code by your AI assistant.",
+  "owner": { "name": "Thien Nguyen", "url": "https://github.com/thiennm27" },
+  "plugins": [
+    { "name": "pixeldio", "source": "./", "description": "Pixel art pictures, GIFs and short films with music, drawn in code." }
+  ]
+}
