@@ -9,7 +9,7 @@
 
 An open source skill for Claude, Codex and other AI assistants that makes pixel art videos, GIFs and pictures. Describe a scene, and the assistant draws it in code, with captions, music and sound effects if you want them.
 
-<img src="assets/banner.png" alt="A beekeeper, a neon DJ and a knight in three pixel art styles" width="100%">
+![A beekeeper, a neon DJ and a knight in three pixel art styles](assets/banner.png)
 
 ## Features
 
@@ -21,7 +21,9 @@ An open source skill for Claude, Codex and other AI assistants that makes pixel 
 - Everything is drawn in code, so you can change one color or translate a sign and keep the rest
 - No image service to sign up or pay for
 
-<p align="center"><img src="assets/film.gif" alt="The same short film in English, Vietnamese and Chinese" width="820"><br><sub>One film in three languages. Only the text file changes.</sub></p>
+![The same short film in English, Vietnamese and Chinese](assets/film.gif)
+
+*One film in three languages. Only the text file changes.*
 
 ## Installation
 

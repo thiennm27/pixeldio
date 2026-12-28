@@ -1,7 +1,7 @@
 # Letters
 
 - Latin letters, with Vietnamese marks: drawn for Pixeldio, in `../text.js`.
-- `zh.b64`: Chinese, simplified and traditional, and its punctuation. Converted from [Fusion Pixel Font](https://github.com/TakWolf/fusion-pixel-font), 12px, SIL Open Font License 1.1, see `zh-LICENSE.txt`. Fusion Pixel Font builds its 12px letters mainly on [Ark Pixel Font](https://github.com/TakWolf/ark-pixel-font) and [Cubic 11](https://github.com/ACh-K/Cubic-11), both under the same license. `zh.b64` stays under that license; everything else in Pixeldio is MIT.
+- `zh-1.b64` and `zh-2.b64`, one set in two files: Chinese, simplified and traditional, and its punctuation. Converted from [Fusion Pixel Font](https://github.com/TakWolf/fusion-pixel-font), 12px, SIL Open Font License 1.1, see `zh-LICENSE.txt`. Fusion Pixel Font builds its 12px letters mainly on [Ark Pixel Font](https://github.com/TakWolf/ark-pixel-font) and [Cubic 11](https://github.com/ACh-K/Cubic-11), both under the same license. Both files stay under that license; everything else in Pixeldio is MIT.
 
 ## Add a language
 

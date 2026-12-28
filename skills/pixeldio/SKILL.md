@@ -1,7 +1,7 @@
 ---
 name: "pixeldio"
 description: "Draw side-view pixel art in code, in three styles: cozy 16-bit (default), neon cyberpunk and dark fantasy. Mascots, people, animals, objects, vehicles, scenery and interiors, at a coarse, medium or fine level of detail and in any output size up to 4K, as a still picture, a looping GIF, a sprite sheet or a short film (MP4) with captions and music, with words in one or more languages. Use when asked for pixel art, a pixel mascot, or a pixel scene, animation or video for an app or site. Before drawing anything new, it first asks the user for the kind (still, GIF or short video), size, detail level and language."
-license: MIT, except code/letters/zh.b64 (SIL Open Font License 1.1)
+license: MIT, except code/letters/zh-*.b64 (SIL Open Font License 1.1)
 ---
 
 # Pixeldio

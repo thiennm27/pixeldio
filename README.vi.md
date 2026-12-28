@@ -9,7 +9,7 @@
 
 Bộ kỹ năng (skill) mã nguồn mở giúp Claude, Codex và các trợ lý AI khác làm video, GIF và ảnh pixel art. Bạn tả cảnh, trợ lý vẽ cảnh đó bằng code, kèm phụ đề, nhạc và tiếng động nếu bạn muốn.
 
-<img src="assets/banner.png" alt="Người nuôi ong, DJ neon và hiệp sĩ, ba phong cách pixel art" width="100%">
+![Người nuôi ong, DJ neon và hiệp sĩ, ba phong cách pixel art](assets/banner.png)
 
 ## Tính năng
 
@@ -21,7 +21,9 @@ Bộ kỹ năng (skill) mã nguồn mở giúp Claude, Codex và các trợ lý 
 - Mọi thứ vẽ bằng code, nên đổi một màu hay dịch một biển hiệu mà phần còn lại giữ nguyên
 - Không cần đăng ký hay trả tiền cho dịch vụ tạo ảnh nào
 
-<p align="center"><img src="assets/film.gif" alt="Cùng một đoạn phim bằng tiếng Anh, tiếng Việt và tiếng Trung" width="820"><br><sub>Một đoạn phim, ba ngôn ngữ. Chỉ file chữ thay đổi.</sub></p>
+![Cùng một đoạn phim bằng tiếng Anh, tiếng Việt và tiếng Trung](assets/film.gif)
+
+*Một đoạn phim, ba ngôn ngữ. Chỉ file chữ thay đổi.*
 
 ## Cài đặt
 
